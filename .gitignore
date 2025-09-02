@@ -1,0 +1,10 @@
+# Ignore the required artifacts, which should be generated or downloaded by the user.
+required_artifacts/
+
+# Ignore virtual environment
+venv/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
